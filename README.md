@@ -15,5 +15,7 @@ Local-First Engineering: Pioneered local-first architectural patterns using libS
 ## Current Pursuits
 
 Exploring quantitative methods and their applications in software systems
+
 Working toward the Chartered Financial Analyst (CFA) Level I certification
+
 Building a better way to author specialized content at scale
